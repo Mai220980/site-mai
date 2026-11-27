@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarifs — Maï, Énergéticienne, Médium & Sophrologue à Béziers</title>
+<meta name="description" content="Tarifs des séances de Maï : soins énergétiques, médiumnité, contact avec les défunts, archives akashiques, relaxation, sophrologie et formation au Reiki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --terracotta:#8B5143;
+    --terracotta-deep:#6E3F35;
+    --cream:#F6E4D6;
+    --cream-soft:#FBF2E9;
+    --brown:#573E2C;
+    --gold:#C9A177;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    color:var(--brown);
+    background:var(--cream);
+    line-height:1.7;
+  }
+  h1,h2,h3,.serif{font-family:'Playfair Display',serif;}
+  .script{font-family:'Sacramento',cursive;}
+  a{text-decoration:none;color:inherit;}
+  .eyebrow{
+    letter-spacing:3px;
+    text-transform:uppercase;
+    font-size:0.72rem;
+    font-weight:500;
+    color:var(--terracotta-deep);
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:var(--cream-soft);
+    border-bottom:1px solid rgba(139,81,67,0.15);
+    padding:14px 6vw;
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .nav-brand{display:flex;align-items:center;gap:10px;}
+  .nav-brand img{height:38px;width:auto;}
+  .nav-brand span{font-family:'Playfair Display',serif;font-size:1.3rem;letter-spacing:2px;color:var(--terracotta-deep);}
+  .nav-links{display:flex;gap:26px;flex-wrap:wrap;}
+  .nav-links a{
+    font-size:0.85rem;font-weight:500;color:var(--brown);
+    position:relative;padding-bottom:4px;
+  }
+  .nav-links a:after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1px;
+    background:var(--terracotta);transition:width .25s ease;
+  }
+  .nav-links a:hover:after{width:100%;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    width:100%;
+    line-height:0;
+  }
+  .hero img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+
+  .hero-arch{
+    background:var(--cream);
+    width:100%;
+    max-width:1100px;
+    margin-top:0;
+    border-radius:70px 70px 0 0;
+    padding:38px 6vw 46px;
+    text-align:center;
+    box-shadow:0 -8px 30px rgba(0,0,0,0.08);
+  }
+  .hero-arch h1{
+    font-size:clamp(2.6rem,6vw,4.2rem);
+    letter-spacing:6px;
+    color:var(--brown);
+    margin:6px 0 4px;
+  }
+  .hero-arch .eyebrow{font-size:0.85rem;}
+  .hero-tagline{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(1.3rem,2.4vw,1.9rem);
+    color:var(--terracotta-deep);
+    max-width:760px;
+    margin:18px auto 0;
+    line-height:1.4;
+  }
+
+  section{padding:80px 6vw;max-width:1180px;margin:0 auto;}
+  .section-title{text-align:center;margin-bottom:14px;font-size:clamp(1.8rem,3.4vw,2.6rem);}
+  .section-lede{text-align:center;max-width:720px;margin:0 auto 50px;color:var(--terracotta-deep);font-size:1.02rem;}
+
+  /* ---------- ACCUEIL body ---------- */
+  .intro-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:50px;align-items:center;}
+  .intro-grid p{margin:0 0 16px;}
+  .pill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+  .pill-list span{
+    background:var(--cream-soft);
+    border:1px solid var(--terracotta);
+    color:var(--terracotta-deep);
+    padding:8px 16px;border-radius:30px;font-size:0.85rem;font-weight:500;
+  }
+  .offer-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:16px;margin:36px 0;
+  }
+  .offer-card{
+    background:var(--cream-soft);
+    border-left:4px solid var(--terracotta);
+    padding:18px 20px;border-radius:6px;
+    font-weight:500;
+  }
+  .quote-block{
+    text-align:center;margin:56px auto 0;max-width:640px;
+  }
+  .quote-block .script{font-size:2rem;color:var(--terracotta-deep);}
+  .quote-block cite{display:block;font-style:normal;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--brown);opacity:0.7;margin-top:8px;}
+
+  .cta-band{
+    background:var(--terracotta);color:#fff;
+    text-align:center;padding:56px 6vw;
+    border-radius:40px;margin:70px 6vw 0;
+  }
+  .cta-band h3{font-size:1.6rem;margin:0 0 10px;}
+  .cta-band .btn{margin-left:6px;margin-right:6px;}
+  .btn{
+    display:inline-block;margin-top:20px;
+    background:#fff;color:var(--terracotta-deep);
+    padding:13px 34px;border-radius:30px;font-weight:600;font-size:0.9rem;
+    letter-spacing:0.5px;
+  }
+  .btn:hover{background:var(--cream-soft);}
+
+  /* ---------- A PROPOS ---------- */
+  .apropos-wrap{background:var(--cream-soft);}
+  .approche-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:10px;}
+  .approche-card{
+    background:#fff;padding:28px 24px;border-radius:16px;
+    box-shadow:0 4px 18px rgba(87,62,44,0.06);
+  }
+  .approche-card h3{font-size:1.15rem;margin:0 0 10px;color:var(--terracotta-deep);}
+  .approche-card ul{margin:0;padding-left:18px;}
+  .approche-card li{margin-bottom:6px;}
+
+  .timeline{margin-top:50px;border-left:2px solid var(--terracotta);padding-left:30px;}
+  .timeline-item{position:relative;margin-bottom:28px;}
+  .timeline-item:before{
+    content:"";position:absolute;left:-37px;top:5px;
+    width:12px;height:12px;border-radius:50%;background:var(--terracotta);
+  }
+  .timeline-item .year{font-weight:600;color:var(--terracotta-deep);display:block;font-size:0.95rem;}
+
+  .ethics-box{
+    margin-top:56px;background:#fff;border:1px solid var(--terracotta);
+    border-radius:16px;padding:28px 30px;font-size:0.92rem;
+  }
+  .ethics-box h4{margin:0 0 10px;color:var(--terracotta-deep);font-family:'Playfair Display',serif;font-size:1.1rem;}
+
+  /* ---------- ACCOMPAGNEMENTS ---------- */
+  .service-row{
+    display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+    padding:44px 0;border-bottom:1px solid rgba(139,81,67,0.15);
+  }
+  .service-row:last-of-type{border-bottom:none;}
+  .service-row.reverse .service-text{order:2;}
+  .service-row.reverse .service-media{order:1;}
+  .service-text h3{font-size:1.5rem;margin:0 0 12px;color:var(--terracotta-deep);}
+  .service-media img{width:100%;border-radius:20px;display:block;}
+  .modalite{font-size:0.85rem;font-style:italic;color:var(--terracotta-deep);margin:-4px 0 14px;}
+  .btn-tarifs{background:var(--terracotta);color:#fff;border:1px solid var(--terracotta);}
+  .btn-tarifs:hover{background:var(--terracotta-deep);color:#fff;}
+  .badge-nouveau{display:inline-block;background:var(--terracotta);color:#fff;font-size:0.68rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:30px;margin-bottom:10px;}
+  .service-media.placeholder{
+    background:var(--cream-soft);border:1px dashed var(--terracotta);
+    border-radius:20px;min-height:200px;
+    display:flex;align-items:center;justify-content:center;
+    text-align:center;font-size:0.85rem;color:var(--terracotta-deep);padding:20px;
+  }
+
+  /* ---------- ATELIERS ---------- */
+  .ateliers-wrap{background:var(--cream-soft);}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:14px;}
+  .step{background:#fff;border-radius:16px;padding:26px;text-align:center;box-shadow:0 4px 18px rgba(87,62,44,0.06);}
+  .step .num{
+    font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--terracotta);
+    display:block;margin-bottom:8px;
+  }
+  .benefits-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px;}
+  .benefits-grid div{
+    background:#fff;padding:16px 20px;border-radius:10px;font-weight:500;
+    border-left:4px solid var(--terracotta);
+  }
+  .atelier-card{
+    margin-top:50px;background:#fff;border:2px dashed var(--terracotta);
+    border-radius:20px;padding:30px;text-align:center;
+  }
+  .atelier-card table{width:100%;margin-top:16px;border-collapse:collapse;font-size:0.92rem;}
+  .atelier-card td{padding:10px;border-bottom:1px solid var(--cream);text-align:left;}
+  .atelier-card td:first-child{font-weight:600;color:var(--terracotta-deep);width:35%;}
+
+  /* ---------- PRÉ-RÉSERVATION ---------- */
+  .prereservation-card{
+    display:none;
+    scroll-margin-top:90px;
+    margin-top:36px;background:#fff;border-radius:20px;padding:34px 32px;
+    box-shadow:0 4px 18px rgba(87,62,44,0.07);
+  }
+  .prereservation-card:target{
+    display:block;
+    animation:pr-reveal 0.4s ease;
+  }
+  @keyframes pr-reveal{
+    from{opacity:0;transform:translateY(-8px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  .prereservation-card h3{text-align:center;color:var(--terracotta-deep);font-size:1.4rem;margin:0 0 10px;}
+  .prereservation-card .pr-lede{text-align:center;max-width:640px;margin:0 auto 26px;font-size:0.92rem;color:var(--terracotta-deep);}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-bottom:20px;}
+  .pr-grid .full{grid-column:1/-1;}
+  .prereservation-card label{display:block;font-size:0.78rem;font-weight:600;margin-bottom:5px;color:var(--terracotta-deep);}
+  .prereservation-card input[type=text],
+  .prereservation-card input[type=email],
+  .prereservation-card input[type=tel],
+  .prereservation-card input[type=number],
+  .prereservation-card textarea{
+    width:100%;padding:11px 13px;border:1px solid #E3CFC0;border-radius:10px;
+    font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--brown);
+    background:var(--cream-soft);
+  }
+  .prereservation-card textarea{min-height:70px;resize:vertical;}
+  .pr-payment{margin-bottom:22px;}
+  .pr-payment > label:first-child{margin-bottom:10px;}
+  .pr-radio{
+    display:block;border:1.5px solid #E3CFC0;border-radius:14px;padding:14px 16px;
+    margin-bottom:10px;font-size:0.88rem;font-weight:400;cursor:pointer;background:var(--cream-soft);
+  }
+  .pr-radio input{margin-right:8px;}
+  .pr-radio em{display:block;font-size:0.78rem;opacity:0.75;margin-top:4px;font-style:italic;}
+  .pr-submit{
+    display:block;width:100%;background:var(--terracotta);color:#fff;border:none;
+    border-radius:30px;padding:14px;font-weight:600;font-size:0.95rem;cursor:pointer;
+  }
+  .pr-submit:hover{background:var(--terracotta-deep);}
+  @media(max-width:700px){.pr-grid{grid-template-columns:1fr;}}
+
+  /* ---------- AVIS CLIENTS ---------- */
+  .avis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:10px;}
+  .avis-grid.avis-grid-1{grid-template-columns:minmax(0,480px);justify-content:center;}
+  .avis-grid.avis-grid-2{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center;}
+  .avis-card{
+    background:#fff;border-radius:16px;padding:28px 26px;
+    box-shadow:0 4px 18px rgba(87,62,44,0.06);
+    display:flex;flex-direction:column;
+  }
+  .avis-card .stars{color:var(--gold);font-size:1rem;letter-spacing:2px;margin-bottom:14px;}
+  .avis-card p{font-style:italic;color:var(--brown);flex:1;margin:0 0 16px;}
+  .avis-card .avis-auteur{font-weight:600;color:var(--terracotta-deep);font-size:0.9rem;}
+  .avis-cta{text-align:center;margin-top:40px;}
+  .avis-empty{
+    max-width:520px;margin:10px auto 0;text-align:center;
+    background:#fff;border:2px dashed var(--terracotta);border-radius:20px;
+    padding:34px 30px;color:var(--terracotta-deep);
+  }
+  .avis-empty p{margin:0 0 8px;}
+  .avis-empty p:last-child{margin-bottom:0;}
+  @media(max-width:900px){.avis-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:700px){.avis-grid{grid-template-columns:1fr;}}
+  @media(max-width:700px){.avis-grid.avis-grid-2{grid-template-columns:1fr;}}
+
+  .avis-form-card{
+    display:none;
+    scroll-margin-top:90px;
+    margin-top:36px;background:#fff;border-radius:20px;padding:34px 32px;
+    box-shadow:0 4px 18px rgba(87,62,44,0.07);
+  }
+  .avis-form-card:target{display:block;animation:pr-reveal 0.4s ease;}
+  .avis-form-card h3{text-align:center;color:var(--terracotta-deep);font-size:1.4rem;margin:0 0 10px;}
+  .avis-form-card .pr-lede{text-align:center;max-width:640px;margin:0 auto 26px;font-size:0.92rem;color:var(--terracotta-deep);}
+  .avis-form-card label{display:block;font-size:0.78rem;font-weight:600;margin-bottom:5px;color:var(--terracotta-deep);}
+  .avis-form-card input[type=text],
+  .avis-form-card select,
+  .avis-form-card textarea{
+    width:100%;padding:11px 13px;border:1px solid #E3CFC0;border-radius:10px;
+    font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--brown);
+    background:var(--cream-soft);
+  }
+  .avis-form-card textarea{min-height:90px;resize:vertical;}
+
+  /* ---------- CONTACT / FOOTER ---------- */
+  .contact-pills{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:0 6vw 40px;
+  }
+  .contact-pills a, .contact-pills span{
+    display:flex;align-items:center;gap:10px;
+    border:1.5px solid var(--terracotta);border-radius:40px;
+    padding:12px 26px;font-size:0.9rem;font-weight:500;
+    color:var(--brown);
+  }
+  .contact-pills .icon{
+    width:26px;height:26px;border-radius:50%;background:var(--terracotta);
+    color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.8rem;
+  }
+  footer{
+    background:var(--terracotta);color:#fff;text-align:center;
+    padding:38px 6vw 46px;
+  }
+  footer .script{font-size:2.4rem;}
+
+  @media (max-width:820px){
+    .intro-grid,.approche-grid,.steps,.benefits-grid,.service-row{grid-template-columns:1fr;}
+    .service-row.reverse .service-text, .service-row.reverse .service-media{order:initial;}
+    .nav-links{gap:14px;}
+  }
+</style>
+<style>
+  .nav-links a.actif:after{width:100%;}
+  .tarifs-intro{text-align:center;padding-bottom:20px;}
+  .tarifs-intro .script{font-size:2.6rem;color:var(--terracotta-deep);margin:0;line-height:1.2;}
+  .tarifs-bloc{max-width:820px;margin:0 auto 34px;background:var(--cream-soft);border-radius:24px;padding:30px 6%;box-shadow:0 4px 18px rgba(87,62,44,0.06);}
+  .tarifs-bloc h2{text-align:center;font-size:1.5rem;color:var(--terracotta-deep);margin:0 0 14px;}
+  .tarif-ligne{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dotted rgba(139,81,67,0.35);}
+  .tarif-ligne:last-child{border-bottom:none;}
+  .tarif-ligne .nom{font-weight:500;}
+  .tarif-ligne .nom small{display:block;font-weight:400;font-size:0.82rem;opacity:.8;}
+  .tarif-ligne .prix{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;color:var(--terracotta-deep);white-space:nowrap;}
+  .tarifs-note{max-width:820px;margin:0 auto;text-align:center;font-size:0.92rem;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand"><a href="./"><span>MAÏ</span></a></div>
+  <div class="nav-links">
+    <a href="./#accueil">Accueil</a>
+    <a href="./#apropos">À propos</a>
+    <a href="./#accompagnements">Accompagnements</a>
+    <a href="tarifs.html" class="actif">Tarifs</a>
+    <a href="./#ateliers">Ateliers de groupe</a>
+    <a href="bon-cadeau.html">Bons cadeaux</a>
+    <a href="./#avis">Avis</a>
+    <a href="https://keloa.fr/" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    <a href="./#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="tarifs-intro">
+  <div class="eyebrow">Tarifs</div>
+  <p class="script">Prenez le temps de prendre soin de vous</p>
+  <p class="section-lede" style="margin-bottom:0;">Chaque séance est unique et s'adapte à vos besoins du moment. Retrouvez ci-dessous l'ensemble de mes prestations et leurs tarifs.</p>
+</section>
+
+<section style="padding-top:10px;">
+  <div class="tarifs-bloc">
+    <h2>Soins énergétiques</h2>
+    <div class="tarif-ligne"><span class="nom">Harmonisation énergétique des chakras</span><span class="prix">40 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Soin à distance</span><span class="prix">50 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Soin corps âme esprit</span><span class="prix">60 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Soin complet<small>Guidance, soin corps âme esprit et facilitation de projets</small></span><span class="prix">80 €</span></div>
+  </div>
+
+  <div class="tarifs-bloc">
+    <h2>Médiumnité</h2>
+    <div class="tarif-ligne"><span class="nom">Séance de médiumnité, guidances</span><span class="prix">50 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Contact avec les défunts</span><span class="prix">60 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Accès aux archives akashiques</span><span class="prix">60 €</span></div>
+  </div>
+
+  <div class="tarifs-bloc">
+    <h2>Détente et sophrologie</h2>
+    <div class="tarif-ligne"><span class="nom">Relaxation individuelle<small>Environ 20 minutes</small></span><span class="prix">20 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Sophrologie, séance individuelle<small>Protocole sur mesure</small></span><span class="prix">50 €</span></div>
+  </div>
+
+  <div class="tarifs-bloc">
+    <h2>Formation au Reiki</h2>
+    <div class="tarif-ligne"><span class="nom">Reiki niveau 1</span><span class="prix">180 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Reiki niveau 2</span><span class="prix">250 €</span></div>
+    <div class="tarif-ligne"><span class="nom">Reiki niveau 3</span><span class="prix">350 €</span></div>
+  </div>
+
+  <p class="tarifs-note">Les ateliers de sophrologie en groupe font l'objet d'un tarif spécifique, annoncé avec chaque date.</p>
+
+  <div class="cta-band">
+    <h3>✨ Envie de réserver ou d'offrir une séance ?</h3>
+    <p style="margin:0;opacity:0.95;">Bons cadeaux disponibles pour toutes les prestations.</p>
+    <a href="https://keloa.fr/" target="_blank" rel="noopener" class="btn">Prendre rendez-vous</a>
+    <a href="bon-cadeau.html" class="btn">Offrir un bon cadeau</a>
+  </div>
+
+  <div class="ethics-box">
+    <h4>Cadre et éthique de l'accompagnement</h4>
+    <p style="margin-bottom:0;">Les soins énergétiques, les guidances et les accompagnements proposés s'inscrivent dans une démarche de bien-être et de développement personnel et ne remplacent en aucun cas un suivi, un traitement ou un avis médical.</p>
+  </div>
+</section>
+
+<section id="contact" style="padding-bottom:0;">
+  <h2 class="section-title">Restons en contact</h2>
+</section>
+<div class="contact-pills">
+  <a href="https://keloa.fr/" target="_blank" rel="noopener"><span class="icon">📅</span> Prendre rendez-vous en ligne</a>
+  <a href="tel:0640110662"><span class="icon">☏</span> 06.40.11.06.62</a>
+  <a href="mailto:mai.delienne@gmail.com"><span class="icon">✉</span> mai.delienne@gmail.com</a>
+  <a href="https://www.facebook.com/mailetincelleinterieure" target="_blank"><span class="icon">f</span> Maï – L'Étincelle Intérieure</a>
+  <a href="https://www.instagram.com/mai_letincelleinterieure.26/" target="_blank"><span class="icon">◎</span> mai_letincelleinterieure.26</a>
+</div>
+
+<footer>
+  <p class="script">"Vous êtes le créateur de votre vie"</p>
+</footer>
+
+</body>
+</html>

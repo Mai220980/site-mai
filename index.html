@@ -179,6 +179,11 @@
   .modalite{font-size:0.85rem;font-style:italic;color:var(--terracotta-deep);margin:-4px 0 14px;}
   .btn-tarifs{background:var(--terracotta);color:#fff;border:1px solid var(--terracotta);}
   .btn-tarifs:hover{background:var(--terracotta-deep);color:#fff;}
+  .btn-google{background:#fff;color:var(--terracotta-deep);border:1px solid var(--terracotta);margin-left:10px;}
+  .btn-google:hover{background:var(--cream-soft);}
+  .g-logo{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:conic-gradient(#EA4335 0 25%,#FBBC05 0 50%,#34A853 0 75%,#4285F4 0);color:#fff;font-weight:700;font-size:0.8rem;margin-right:6px;vertical-align:middle;}
+  @media(max-width:600px){.btn-google{margin:12px 0 0 0;}}
+  .avis-source{display:inline-block;font-size:0.72rem;font-weight:600;color:var(--terracotta-deep);border:1px solid rgba(139,81,67,0.35);border-radius:20px;padding:2px 10px;margin-left:6px;vertical-align:middle;}
   .badge-nouveau{display:inline-block;background:var(--terracotta);color:#fff;font-size:0.68rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:30px;margin-bottom:10px;}
   .service-media.placeholder{
     background:var(--cream-soft);border:1px dashed var(--terracotta);
@@ -720,7 +725,37 @@
     <h2 class="section-title">Avis &amp; témoignages</h2>
     <p class="section-lede">Les retours de celles et ceux qui m'ont fait confiance seront partagés ici au fil du temps.</p>
 
-    <div class="avis-grid avis-grid-2">
+    <div class="avis-grid">
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« Je ne peux que recommander. Tellement de bienveillance, d'écoute et d'humanité. J'ai pris conscience de beaucoup de choses au cours du rendez-vous. »</p>
+        <div class="avis-auteur">— Hervé Tiquet</div>
+      </div>
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« Lieu très sympa, ambiance zen, et Maï est une très belle personne, qui met à l'aise avec une capacité de dingue. Elle m'a confirmé des choses que je savais déjà, sans parler des images qu'elle vous décrit avec précision puisque vous les avez vécues. Maï est une médium qui est dans la cour des grands, à la différence qu'elle ne vous demande pas une somme astronomique pour vous permettre de vivre un moment de bonheur avec vos chers disparus. Je n'aurai plus besoin de chercher LA personne, elle est venue à moi. Gratitude. »</p>
+        <div class="avis-auteur">— Geneviève Sarti</div>
+      </div>
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« Très bonne séance de détente de sophrologie. »</p>
+        <div class="avis-auteur">— Corine</div>
+      </div>
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« Maï est une femme douce, gentille et à l'écoute. Un moment exceptionnel… Un grand merci. »</p>
+        <div class="avis-auteur">— Twety Twety</div>
+      </div>
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« J'ai eu la chance de faire une séance avec Maï et j'en suis ressorti en me sentant vraiment mieux. Elle est très à l'écoute, bienveillante, et elle sait mettre à l'aise dès les premiers instants. J'ai aussi apprécié son professionnalisme : elle prend le temps de comprendre ce qu'on ressent et accompagne la séance avec beaucoup d'attention. On se sent entre de bonnes mains, tout simplement. Merci Maï pour ce moment et pour la qualité de ton accompagnement. »</p>
+        <div class="avis-auteur">— Josué Racaud</div>
+      </div>
+      <div class="avis-card">
+        <div class="stars">★★★★★ <span class="avis-source">Avis Google</span></div>
+        <p>« Tout est dit. Exceptionnelle… On y va sans être forcément convaincu, on en ressort transformé. Inévitablement, ça bouscule une vie. »</p>
+        <div class="avis-auteur">— Urban</div>
+      </div>
       <div class="avis-card">
         <div class="stars">★★★★★</div>
         <p>« J'ai fait appel à Maï à plusieurs reprises. Elle m'a soulagée de douleurs insupportables. Ses canalisations m'ont aidée et m'ont donné la bonne direction grâce à sa connexion aux guides et aux défunts. Elle m'a aussi soulagée de brûlures graves (de plus, à distance). Grâce à ses soins énergétiques, elle m'a aidée à gérer le stress. Un grand merci à toi Maï. Gratitude. »</p>
@@ -735,6 +770,7 @@
 
     <div class="avis-cta">
       <a class="btn" style="background:var(--terracotta);color:#fff;" href="#laisser-avis">Laisser un avis</a>
+      <a class="btn btn-google" href="https://g.page/r/CSFHmTSNJ6QAEAE/review" target="_blank" rel="noopener"><span class="g-logo">G</span> Laisser un avis sur Google</a>
     </div>
 
     <div class="avis-form-card" id="laisser-avis">

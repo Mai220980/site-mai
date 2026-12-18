@@ -645,18 +645,28 @@
       <div class="step"><span class="num">3</span>Retour et partage</div>
     </div>
 
-    <div class="atelier-card">
-      <div class="eyebrow">Prochain atelier</div>
-      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;margin:10px 0 6px;color:var(--terracotta-deep);">À venir prochainement</h3>
-      <p style="margin:14px 0 0;color:var(--brown);line-height:1.6;">Aucun atelier n'est programmé pour le moment. La date, l'horaire, le lieu et le tarif du prochain atelier seront annoncés ici dès qu'ils seront fixés — n'hésitez pas à repasser bientôt !</p>
+    <div class="atelier-card" id="soiree" style="scroll-margin-top:240px;">
+      <div class="eyebrow">Prochaine soirée</div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;margin:10px 0 6px;color:var(--terracotta-deep);">Rendez-vous avec mon être profond</h3>
+      <p style="margin:0;font-weight:500;color:var(--terracotta-deep);">Une soirée pour s'offrir du temps, écouter sa profondeur et apprendre à s'y relier par la méditation</p>
+      <p style="margin:14px auto 0;max-width:620px;color:var(--brown);line-height:1.6;">Le temps d'une soirée, déposez le quotidien et revenez à l'essentiel : vous. Un moment doux, en petit groupe, pour ralentir, se recentrer et se laisser porter par la méditation. Aucune expérience n'est nécessaire.</p>
+      <table>
+        <tr><td>Date</td><td>Vendredi 15 janvier 2027</td></tr>
+        <tr><td>Horaire</td><td>À partir de 20h00</td></tr>
+        <tr><td>Lieu</td><td>Boujan-sur-Libron (34760)</td></tr>
+        <tr><td>Tarif</td><td>20 € par personne<br>Vous venez accompagné(e) ? Votre place est à moitié prix : 30 € à deux au lieu de 40 €.</td></tr>
+        <tr><td>Règlement</td><td>PayPal, Wero ou sur place, au plus tard le dimanche 10 janvier 2027</td></tr>
+      </table>
+      <a href="#prereservation" class="btn btn-tarifs" style="margin-top:24px;">Réserver ma place</a>
     </div>
 
     <div class="prereservation-card" id="prereservation">
-      <a href="#ateliers" style="float:right;font-size:0.8rem;color:var(--terracotta-deep);text-decoration:none;font-weight:600;">✕ Fermer</a>
+      <a href="#soiree" style="float:right;font-size:0.8rem;color:var(--terracotta-deep);text-decoration:none;font-weight:600;">✕ Fermer</a>
       <h3>Pré-réserver ma place</h3>
-      <p class="pr-lede">Complétez ce formulaire pour pré-réserver votre place à l'atelier. <b>Votre réservation ne sera définitivement effective qu'à réception de votre règlement</b>, selon le mode choisi ci-dessous. Vous recevrez un e-mail de confirmation juste après l'envoi de ce formulaire.</p>
+      <p class="pr-lede">Complétez ce formulaire pour pré-réserver votre place à la soirée « Rendez-vous avec mon être profond » du vendredi 15 janvier 2027. <b>Votre réservation ne sera définitivement effective qu'à réception de votre règlement</b>, selon le mode choisi ci-dessous, <b>au plus tard le dimanche 10 janvier 2027</b> (5 jours avant la soirée). Vous recevrez un e-mail de confirmation juste après l'envoi de ce formulaire.</p>
 
       <form action="https://script.google.com/macros/s/AKfycbyrn1kZvZpnU2mK5DQikb_yKD2QZ7gvFFxbUYV373pCIknC2rLKRCCqIcJjiZRkVf-m/exec" method="POST">
+        <input type="hidden" name="Soirée" value="Rendez-vous avec mon être profond - vendredi 15 janvier 2027">
 
         <div class="pr-grid">
           <div>
@@ -692,13 +702,16 @@
         <div class="pr-payment">
           <label>Mode de règlement souhaité *</label>
           <label class="pr-radio">
-            <input type="radio" name="Mode de règlement" value="Wero" required>
+            <input type="radio" name="Mode de règlement" value="PayPal" required>
+            <b>PayPal</b> — envoyez votre règlement sur <a href="https://paypal.me/MDelienne" target="_blank" rel="noopener" style="color:var(--terracotta-deep);">paypal.me/MDelienne</a>
+          </label>
+          <label class="pr-radio">
+            <input type="radio" name="Mode de règlement" value="Wero">
             <b>Wero</b> — envoyez votre règlement via l'application Wero au 06.40.11.06.62
           </label>
           <label class="pr-radio">
-            <input type="radio" name="Mode de règlement" value="Espèces">
-            <b>Espèces</b> — à régler en personne au cabinet : 3 rue de Rocagel, 34500 Béziers
-            <em>Aucune pré-réservation par espèces ne sera prise en compte au-delà de 48h avant l'atelier.</em>
+            <input type="radio" name="Mode de règlement" value="Sur place">
+            <b>Sur place</b> — à Boujan-sur-Libron, jusqu'au 10 janvier 2027 inclus
           </label>
         </div>
 

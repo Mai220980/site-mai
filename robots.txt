@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /vente-sur-place.html
+
+Sitemap: https://mai-etincelle-interieure.fr/sitemap.xml
